@@ -1,0 +1,363 @@
+{
+  "gpu": "NVIDIA L4",
+  "model": "CohereLabs/cohere-transcribe-2.0-vllm",
+  "head_name": "conv_2x_l4",
+  "clips": 400,
+  "audio_s": 2883.69,
+  "audio_min": 48.06,
+  "max_num_seqs_list": [
+    64,
+    32
+  ],
+  "spec_k_list": [
+    16
+  ],
+  "results": {
+    "B64": {
+      "max_num_seqs": 64,
+      "baseline": {
+        "tag": "baseline_b64",
+        "gpu": "NVIDIA L4",
+        "init_s": 80.87,
+        "max_num_seqs": 64,
+        "num_spec_tokens": 0,
+        "prompt_token_ids": [
+          13764,
+          7,
+          4,
+          5,
+          221,
+          62
+        ],
+        "clips": 400,
+        "audio_s": 2883.69,
+        "audio_min": 48.06,
+        "total_tokens": 12449,
+        "batch_wall_s": 19.545,
+        "batch_audio_s_per_s": 147.5,
+        "batch_tok_per_s": 636.9,
+        "b1_clips": 40,
+        "b1_min_ms": 129.27,
+        "b1_p50_ms": 184.89,
+        "b1_p95_ms": 317.68,
+        "b1_mean_ms": 212.21,
+        "b1_audio_s_per_s": 39.9,
+        "batch_spec_stats": null,
+        "b1_spec_stats": null,
+        "sample_texts": [
+          " Whether he was gonna get us access into that.",
+          " No sound broke the stillness of the night.",
+          " Archie checked himself, and the boy laughed.",
+          " Unless you've purposefully sat down to give yourself the same experience or spent the past 70 something years of your life glued to country radio, the same thing is true for you. Number one songs, hit songs, completely absent from our personal experience of country music.",
+          " Nothing but the chimney presented itself."
+        ]
+      },
+      "speculative": {
+        "k16": {
+          "tag": "spec_k16_b64",
+          "gpu": "NVIDIA L4",
+          "init_s": 100.16,
+          "max_num_seqs": 64,
+          "num_spec_tokens": 16,
+          "prompt_token_ids": [
+            13764,
+            7,
+            4,
+            5,
+            221,
+            62
+          ],
+          "clips": 400,
+          "audio_s": 2883.69,
+          "audio_min": 48.06,
+          "total_tokens": 12441,
+          "batch_wall_s": 6.964,
+          "batch_audio_s_per_s": 414.1,
+          "batch_tok_per_s": 1786.4,
+          "b1_clips": 40,
+          "b1_min_ms": 130.3,
+          "b1_p50_ms": 142.73,
+          "b1_p95_ms": 166.72,
+          "b1_mean_ms": 144.83,
+          "b1_audio_s_per_s": 58.5,
+          "batch_spec_stats": {
+            "enc_calls": 33,
+            "enc_reqs": 400,
+            "verify_req_steps": 1453,
+            "proposed": 18303,
+            "accepted": 10419,
+            "accept_rate": 0.56925,
+            "emitted": 11872,
+            "mean_tok_per_verify_step": 8.171
+          },
+          "b1_spec_stats": {
+            "enc_calls": 40,
+            "enc_reqs": 40,
+            "verify_req_steps": 160,
+            "proposed": 2147,
+            "accepted": 1228,
+            "accept_rate": 0.57196,
+            "emitted": 1388,
+            "mean_tok_per_verify_step": 8.675
+          },
+          "sample_texts": [
+            " Whether he was gonna get us access into that.",
+            " No sound broke the stillness of the night.",
+            " Archie checked himself, and the boy laughed.",
+            " Unless you've purposefully sat down to give yourself the same experience or spent the past 70 something years of your life glued to country radio, the same thing is true for you. Number one songs, hit songs, completely absent from our personal experience of country music.",
+            " Nothing but the chimney presented itself."
+          ]
+        }
+      },
+      "comparisons": {
+        "k16": {
+          "exact_token_parity": "390/400",
+          "exact_token_parity_rate": 0.975,
+          "exact_text_parity": "390/400",
+          "batch_speedup": 2.807,
+          "baseline_batch_rt": 147.5,
+          "spec_batch_rt": 414.1,
+          "baseline_batch_tok_s": 636.9,
+          "spec_batch_tok_s": 1786.4,
+          "batch_spec_stats": {
+            "enc_calls": 33,
+            "enc_reqs": 400,
+            "verify_req_steps": 1453,
+            "proposed": 18303,
+            "accepted": 10419,
+            "accept_rate": 0.56925,
+            "emitted": 11872,
+            "mean_tok_per_verify_step": 8.171
+          },
+          "sample_mismatches": [
+            {
+              "idx": 173,
+              "id": "earnings22_70",
+              "domain": "earnings22",
+              "audio_s": 17.92,
+              "len_base": 72,
+              "len_spec": 74,
+              "base_text": " Thank you. Okay, uh, so on the AR side of things, I think we disclosed at the capital markets today that on an LTM basis, uh, operational workflows billings we",
+              "spec_text": " Thank you. Okay, uh, so on the AR side of things, I think we disclosed at the Capital Markets Day that on an LTM basis, uh, operational workflows billings were"
+            },
+            {
+              "idx": 196,
+              "id": "earnings22_52",
+              "domain": "earnings22",
+              "audio_s": 5.84,
+              "len_base": 30,
+              "len_spec": 31,
+              "base_text": " I mean, that's hardly material contributions from that. So all of the growth which you have seen is pretty much organic growth.",
+              "spec_text": " I mean, that's hardly material contributions from that. So, all of the growth which you have seen is pretty much organic growth."
+            },
+            {
+              "idx": 199,
+              "id": "gigaspeech_POD1000000034_S0000042",
+              "domain": "gigaspeech",
+              "audio_s": 16.06,
+              "len_base": 63,
+              "len_spec": 62,
+              "base_text": " The merger between T-Mobile and Sprint is finally done. That deal is worth about $26 billion and leaves us with just three big wireless networks, AT&and T, Ver",
+              "spec_text": " The merger between T-Mobile and Sprint is finally done. That deal is worth about $26 billion and leaves us with just three big wireless networks, AT&T, Verizon"
+            },
+            {
+              "idx": 235,
+              "id": "ls_clean_6930-81414-0009",
+              "domain": "ls_clean",
+              "audio_s": 12.02,
+              "len_base": 47,
+              "len_spec": 46,
+              "base_text": " I awoke to consciousness. Fighting at first, it seemed as if I was fighting with a phantom, but gradually my opponent became more real to me. It was Kaffir.",
+              "spec_text": " I awoke to consciousness, fighting. At first, it seemed as if I was fighting with a phantom, but gradually my opponent became more real to me. It was Kaffir."
+            },
+            {
+              "idx": 243,
+              "id": "ami_sdm_137",
+              "domain": "ami_sdm",
+              "audio_s": 2.61,
+              "len_base": 10,
+              "len_spec": 9,
+              "base_text": " Whatever it was, it all started.",
+              "spec_text": " Whatever it was, last week."
+            }
+          ],
+          "b1_p50_speedup": 1.295,
+          "b1_p95_speedup": 1.905,
+          "b1_mean_speedup": 1.465,
+          "b1_spec_stats": {
+            "enc_calls": 40,
+            "enc_reqs": 40,
+            "verify_req_steps": 160,
+            "proposed": 2147,
+            "accepted": 1228,
+            "accept_rate": 0.57196,
+            "emitted": 1388,
+            "mean_tok_per_verify_step": 8.675
+          }
+        }
+      }
+    },
+    "B32": {
+      "max_num_seqs": 32,
+      "baseline": {
+        "tag": "baseline_b32",
+        "gpu": "NVIDIA L4",
+        "init_s": 58.0,
+        "max_num_seqs": 32,
+        "num_spec_tokens": 0,
+        "prompt_token_ids": [
+          13764,
+          7,
+          4,
+          5,
+          221,
+          62
+        ],
+        "clips": 400,
+        "audio_s": 2883.69,
+        "audio_min": 48.06,
+        "total_tokens": 12440,
+        "batch_wall_s": 29.666,
+        "batch_audio_s_per_s": 97.2,
+        "batch_tok_per_s": 419.3,
+        "b1_clips": 0,
+        "b1_min_ms": null,
+        "b1_p50_ms": null,
+        "b1_p95_ms": null,
+        "b1_mean_ms": null,
+        "b1_audio_s_per_s": null,
+        "batch_spec_stats": null,
+        "b1_spec_stats": null,
+        "sample_texts": [
+          " Whether he was gonna get us access into that.",
+          " No sound broke the stillness of the night.",
+          " Archie checked himself, and the boy laughed.",
+          " Unless you've purposefully sat down to give yourself the same experience or spent the past 70 something years of your life glued to country radio, the same thing is true for you. Number one songs, hit songs, completely absent from our personal experience of country music.",
+          " Nothing but the chimney presented itself."
+        ]
+      },
+      "speculative": {
+        "k16": {
+          "tag": "spec_k16_b32",
+          "gpu": "NVIDIA L4",
+          "init_s": 94.19,
+          "max_num_seqs": 32,
+          "num_spec_tokens": 16,
+          "prompt_token_ids": [
+            13764,
+            7,
+            4,
+            5,
+            221,
+            62
+          ],
+          "clips": 400,
+          "audio_s": 2883.69,
+          "audio_min": 48.06,
+          "total_tokens": 12450,
+          "batch_wall_s": 9.84,
+          "batch_audio_s_per_s": 293.1,
+          "batch_tok_per_s": 1265.3,
+          "b1_clips": 0,
+          "b1_min_ms": null,
+          "b1_p50_ms": null,
+          "b1_p95_ms": null,
+          "b1_mean_ms": null,
+          "b1_audio_s_per_s": null,
+          "batch_spec_stats": {
+            "enc_calls": 71,
+            "enc_reqs": 400,
+            "verify_req_steps": 1464,
+            "proposed": 18369,
+            "accepted": 10426,
+            "accept_rate": 0.56759,
+            "emitted": 11890,
+            "mean_tok_per_verify_step": 8.122
+          },
+          "b1_spec_stats": null,
+          "sample_texts": [
+            " Whether he was gonna get us access into that.",
+            " No sound broke the stillness of the night.",
+            " Archie checked himself, and the boy laughed.",
+            " Unless you've purposefully sat down to give yourself the same experience or spent the past 70 something years of your life glued to country radio, the same thing is true for you. Number one songs, hit songs, completely absent from our personal experience of country music.",
+            " Nothing but the chimney presented itself."
+          ]
+        }
+      },
+      "comparisons": {
+        "k16": {
+          "exact_token_parity": "393/400",
+          "exact_token_parity_rate": 0.9825,
+          "exact_text_parity": "393/400",
+          "batch_speedup": 3.015,
+          "baseline_batch_rt": 97.2,
+          "spec_batch_rt": 293.1,
+          "baseline_batch_tok_s": 419.3,
+          "spec_batch_tok_s": 1265.3,
+          "batch_spec_stats": {
+            "enc_calls": 71,
+            "enc_reqs": 400,
+            "verify_req_steps": 1464,
+            "proposed": 18369,
+            "accepted": 10426,
+            "accept_rate": 0.56759,
+            "emitted": 11890,
+            "mean_tok_per_verify_step": 8.122
+          },
+          "sample_mismatches": [
+            {
+              "idx": 73,
+              "id": "earnings22_9",
+              "domain": "earnings22",
+              "audio_s": 7.58,
+              "len_base": 20,
+              "len_spec": 19,
+              "base_text": " But use these joint use case use cases and success stories as a reference for other potential customers.",
+              "spec_text": " But use these joint use case use cases and success stories as reference for other potential customers."
+            },
+            {
+              "idx": 199,
+              "id": "gigaspeech_POD1000000034_S0000042",
+              "domain": "gigaspeech",
+              "audio_s": 16.06,
+              "len_base": 63,
+              "len_spec": 62,
+              "base_text": " The merger between T-Mobile and Sprint is finally done. That deal is worth about $26 billion and leaves us with just three big wireless networks, AT&and T, Ver",
+              "spec_text": " The merger between T-Mobile and Sprint is finally done. That deal is worth about $26 billion and leaves us with just three big wireless networks, AT&T, Verizon"
+            },
+            {
+              "idx": 229,
+              "id": "ls_other_7902-96594-0003",
+              "domain": "ls_other",
+              "audio_s": 2.46,
+              "len_base": 13,
+              "len_spec": 13,
+              "base_text": " That's right. Of course, well armed.",
+              "spec_text": " That's right. Of course, well armed?"
+            },
+            {
+              "idx": 235,
+              "id": "ls_clean_6930-81414-0009",
+              "domain": "ls_clean",
+              "audio_s": 12.02,
+              "len_base": 40,
+              "len_spec": 47,
+              "base_text": " I awoke to consciousness fighting at first it seemed as if I was fighting with a phantom but gradually my opponent became more real to me it was Kaffir",
+              "spec_text": " I awoke to consciousness. Fighting at first, it seemed as if I was fighting with a phantom, but gradually my opponent became more real to me. It was Kaffir."
+            },
+            {
+              "idx": 249,
+              "id": "earnings22_17",
+              "domain": "earnings22",
+              "audio_s": 10.3,
+              "len_base": 37,
+              "len_spec": 38,
+              "base_text": " Um, uh, and the other half, uh, being classical tensor and engagement, managed connectivity, uh, customer interaction, um, products and so forth.",
+              "spec_text": " Um, uh, and the other half, uh, being classical tensor and engagement, managed connectivity, uh, customer interaction, um, products, and so forth."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

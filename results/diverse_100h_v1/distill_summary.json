@@ -1,0 +1,73 @@
+{
+  "run_id": "diverse_100h_v1",
+  "noise_bank": {
+    "cached": false,
+    "saved_new": 500,
+    "total_wavs": 500
+  },
+  "train_workers": [
+    {
+      "model": "CohereLabs/cohere-transcribe-2.0",
+      "language": "en",
+      "mode": "verbatim",
+      "vocab_size": 16384,
+      "num_shards": 32,
+      "elapsed_s": 512.49,
+      "infeasible_1x_rate": 0.00038,
+      "infeasible_2x_rate": 0.0,
+      "total_seen": 16000,
+      "skipped_duration": 0,
+      "skipped_audio_dup": 0,
+      "skipped_no_eos": 0,
+      "skipped_empty_text": 0,
+      "kept_total": 16000,
+      "feasible_1x": 15994,
+      "feasible_2x": 16000,
+      "infeasible_1x": 6,
+      "infeasible_2x": 0,
+      "total_audio_s": 138238.94
+    },
+    {
+      "model": "CohereLabs/cohere-transcribe-2.0",
+      "language": "en",
+      "mode": "verbatim",
+      "vocab_size": 16384,
+      "num_shards": 32,
+      "elapsed_s": 883.95,
+      "infeasible_1x_rate": 0.0,
+      "infeasible_2x_rate": 0.0,
+      "total_seen": 16000,
+      "skipped_duration": 0,
+      "skipped_audio_dup": 0,
+      "skipped_no_eos": 0,
+      "skipped_empty_text": 0,
+      "kept_total": 16000,
+      "feasible_1x": 16000,
+      "feasible_2x": 16000,
+      "infeasible_1x": 0,
+      "infeasible_2x": 0,
+      "total_audio_s": 192359.39
+    }
+  ],
+  "val": {
+    "model": "CohereLabs/cohere-transcribe-2.0",
+    "language": "en",
+    "mode": "verbatim",
+    "vocab_size": 16384,
+    "num_shards": 2,
+    "elapsed_s": 58.06,
+    "infeasible_1x_rate": 0.0,
+    "infeasible_2x_rate": 0.0,
+    "total_seen": 800,
+    "skipped_duration": 0,
+    "skipped_audio_dup": 0,
+    "skipped_no_eos": 0,
+    "skipped_empty_text": 0,
+    "kept_total": 800,
+    "feasible_1x": 800,
+    "feasible_2x": 800,
+    "infeasible_1x": 0,
+    "infeasible_2x": 0,
+    "total_audio_s": 5331.96
+  }
+}

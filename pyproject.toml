@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-cohere-ctc"
+version = "0.1.0"
+description = "One-shot CTC speculative decoding draft head and zero-fork vLLM V2 plugin for Cohere Transcribe 2.0"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Deepesh Bansal" }]
+requires-python = ">=3.11"
+keywords = ["vllm", "speculative-decoding", "asr", "ctc", "cohere-transcribe"]
+dependencies = [
+    "torch>=2.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/hitmannoob/cohere-transcribe-ctc-spec"
+Repository = "https://github.com/hitmannoob/cohere-transcribe-ctc-spec"
+Weights = "https://huggingface.co/d-s-b/cohere-transcribe-ctc-spec"
+
+[project.entry-points."vllm.general_plugins"]
+cohere_ctc = "vllm_cohere_ctc.plugin:register"
+
+[tool.setuptools.packages.find]
+include = ["vllm_cohere_ctc*", "draft_head*"]

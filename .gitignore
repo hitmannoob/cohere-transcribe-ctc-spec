@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.DS_Store
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.jsonl
+hf_export/
+blog/
+launch/
+smoke-l4/
+tmp/
+.pytest_cache/

@@ -1,0 +1,374 @@
+{
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "model": "CohereLabs/cohere-transcribe-2.0-vllm",
+  "head_name": "conv_2x_l4",
+  "num_spec_tokens": 16,
+  "max_num_seqs": 128,
+  "normalizer": "whisper_normalizer.english.EnglishTextNormalizer",
+  "overall": {
+    "clips_total": 8557,
+    "clips_scored_wer": 8534,
+    "audio_hours": 17.29,
+    "ref_words": 175304,
+    "baseline_wer_micro_pct": 5.8652,
+    "spec_wer_micro_pct": 5.8595,
+    "delta_wer_micro_pp": -0.0057,
+    "baseline_wer_macro_pct": 11.6158,
+    "spec_wer_macro_pct": 11.6057,
+    "delta_wer_macro_pp": -0.0101,
+    "spec_vs_base_wer_pct": 0.0597,
+    "exact_token_parity": "8401/8557",
+    "exact_token_parity_pct": 98.177,
+    "exact_norm_text_parity": "8482/8557",
+    "exact_norm_text_parity_pct": 99.124,
+    "baseline_wall_s": 176.79,
+    "spec_wall_s": 48.21,
+    "overall_speedup": 3.667,
+    "baseline_audio_s_per_s": 352.1,
+    "spec_audio_s_per_s": 1291.2,
+    "mean_tok_per_verify_step": 8.12,
+    "accept_rate": 0.58
+  },
+  "domains": {
+    "ls_clean": {
+      "clips": 2619,
+      "audio_min": 323.63,
+      "baseline_wall_s": 56.927,
+      "spec_wall_s": 13.866,
+      "speedup": 4.106,
+      "baseline_audio_s_per_s": 341.1,
+      "spec_audio_s_per_s": 1400.4,
+      "spec_stats": {
+        "enc_calls": 105,
+        "enc_reqs": 2619,
+        "verify_req_steps": 8086,
+        "proposed": 100761,
+        "accepted": 67474,
+        "accept_rate": 0.66964,
+        "emitted": 75560,
+        "mean_tok_per_verify_step": 9.345
+      },
+      "clips_total": 2619,
+      "clips_scored_wer": 2619,
+      "ref_words": 52758,
+      "baseline_wer_pct": 1.3477,
+      "spec_wer_pct": 1.3496,
+      "delta_wer_pp": 0.0019,
+      "spec_vs_base_wer_pct": 0.0285,
+      "exact_token_parity": "2593/2619",
+      "exact_token_parity_pct": 99.007,
+      "exact_raw_text_parity_pct": 99.007,
+      "exact_norm_text_parity": "2608/2619",
+      "exact_norm_text_parity_pct": 99.58,
+      "sample_norm_diffs": [
+        {
+          "id": "ls_clean_2094-142345-0009",
+          "audio_s": 14.4,
+          "ref": "for the great barn doors are thrown wide open and men are busy there mending the harness under the superintendence of mister goby the whitta",
+          "base": "for the great barn doors are thrown wide open and men are busy there mending the harness under the superintendence of mister goby the whitta",
+          "spec": "for the great barn doors are thrown wide open and men are busy there mending the harness under the superintendence of mister goby the widow "
+        },
+        {
+          "id": "ls_clean_2094-142345-0028",
+          "audio_s": 6.84,
+          "ref": "no no no totty ud get her feet wet said missus poyser carrying away her iron",
+          "base": "no no no toddy would get her feet wet said misses poyser carrying away her iron",
+          "spec": "no no no toddy would get her feet wet said missus poyser carrying away her iron"
+        },
+        {
+          "id": "ls_clean_2961-960-0000",
+          "audio_s": 27.18,
+          "ref": "he passes abruptly from persons to ideas and numbers and from ideas and numbers to persons from the heavens to man from astronomy to physiol",
+          "base": "he passes abruptly from persons to ideas and numbers and from ideas and numbers to persons from the heavens to men from astronomy to physiol",
+          "spec": "he passes abruptly from persons to ideas and numbers and from ideas and numbers to persons from the heavens to man from astronomy to physiol"
+        },
+        {
+          "id": "ls_clean_1995-1826-0023",
+          "audio_s": 8.14,
+          "ref": "goobers do not grow on the tops of vines but underground on the roots like yams is that so",
+          "base": "goobbles do not grow on the tops of vines but on the ground on the roots like yams is that so",
+          "spec": "goobles do not grow on the tops of vines but on the ground on the roots like yams is that so"
+        },
+        {
+          "id": "ls_clean_1284-1181-0020",
+          "audio_s": 6.73,
+          "ref": "dear me what a chatterbox you are getting to be unc remarked the magician who was pleased with the compliment",
+          "base": "dear me what a chatterbox you are getting to be unc remarked the magician who was pleased with the compliment",
+          "spec": "dear me what a chatterbox you are getting to be unk remarked the magician who was pleased with the compliment"
+        }
+      ]
+    },
+    "ls_other": {
+      "clips": 2938,
+      "audio_min": 319.92,
+      "baseline_wall_s": 57.453,
+      "spec_wall_s": 15.451,
+      "speedup": 3.718,
+      "baseline_audio_s_per_s": 334.1,
+      "spec_audio_s_per_s": 1242.3,
+      "spec_stats": {
+        "enc_calls": 123,
+        "enc_reqs": 2938,
+        "verify_req_steps": 9517,
+        "proposed": 113148,
+        "accepted": 66010,
+        "accept_rate": 0.5834,
+        "emitted": 75527,
+        "mean_tok_per_verify_step": 7.936
+      },
+      "clips_total": 2938,
+      "clips_scored_wer": 2938,
+      "ref_words": 52554,
+      "baseline_wer_pct": 2.5631,
+      "spec_wer_pct": 2.5517,
+      "delta_wer_pp": -0.0114,
+      "spec_vs_base_wer_pct": 0.0286,
+      "exact_token_parity": "2907/2938",
+      "exact_token_parity_pct": 98.945,
+      "exact_raw_text_parity_pct": 98.945,
+      "exact_norm_text_parity": "2926/2938",
+      "exact_norm_text_parity_pct": 99.592,
+      "sample_norm_diffs": [
+        {
+          "id": "ls_other_4198-61336-0002",
+          "audio_s": 7.72,
+          "ref": "well might sharduris exclaim in the words of the prophet where is the king of arpad",
+          "base": "well might shardurus exclaim in the words of the prophet where is the king of arpad",
+          "spec": "well might sharduris exclaim in the words of the prophet where is the king of arpad"
+        },
+        {
+          "id": "ls_other_6128-63244-0023",
+          "audio_s": 10.3,
+          "ref": "when miss birdseye approached it transfigured her familiar her comical shape and made the poor little humanitary hack seem already a martyr",
+          "base": "when miss birds eye approached it transfigured her familiar her comical shape and made the poor little humanitary hack seem already a martyr",
+          "spec": "when miss birdseye approached it transfigured her familiar her comical shape and made the poor little humanitary hack seem already a martyr"
+        },
+        {
+          "id": "ls_other_5484-24317-0014",
+          "audio_s": 14.54,
+          "ref": "crates had really been invited in order to win him over to the queens because but charming fair haired nico had been commissioned by the con",
+          "base": "crates had really been invited in order to win him over to the queens because but charming fair haired nico had been commissioned by the con",
+          "spec": "crates had really been invited in order to win him over to the queens because but charming fair haired nico had been commissioned by the con"
+        },
+        {
+          "id": "ls_other_5484-24317-0024",
+          "audio_s": 13.86,
+          "ref": "he winked at her and made a significant gesture as he spoke and then informed the blind artist how graciously arsinoe had remembered him whe",
+          "base": "he winked at her and made a significant gesture as he spoke and then informed the blind artist how graciously arsenault had remembered him w",
+          "spec": "he winked at her and made a significant gesture as he spoke and then informed the blind artist how graciously arsinoe had remembered him whe"
+        },
+        {
+          "id": "ls_other_2033-164914-0011",
+          "audio_s": 8.95,
+          "ref": "but take these 100 diners and give them to the singer and bring him to me gently and do him no hurt",
+          "base": "but take these 100 dinars and give them to the singer and bring him to me gently and do him no hurt",
+          "spec": "but take these 100 dinners and give them to the singer and bring him to me gently and do him no hurt"
+        }
+      ]
+    },
+    "ami_sdm": {
+      "clips": 1000,
+      "audio_min": 40.86,
+      "baseline_wall_s": 8.872,
+      "spec_wall_s": 4.75,
+      "speedup": 1.868,
+      "baseline_audio_s_per_s": 276.3,
+      "spec_audio_s_per_s": 516.2,
+      "spec_stats": {
+        "enc_calls": 36,
+        "enc_reqs": 1000,
+        "verify_req_steps": 2175,
+        "proposed": 15535,
+        "accepted": 7792,
+        "accept_rate": 0.50158,
+        "emitted": 9967,
+        "mean_tok_per_verify_step": 4.583
+      },
+      "clips_total": 1000,
+      "clips_scored_wer": 978,
+      "ref_words": 7239,
+      "baseline_wer_pct": 37.2842,
+      "spec_wer_pct": 37.2565,
+      "delta_wer_pp": -0.0276,
+      "spec_vs_base_wer_pct": 0.6234,
+      "exact_token_parity": "956/1000",
+      "exact_token_parity_pct": 95.6,
+      "exact_raw_text_parity_pct": 95.6,
+      "exact_norm_text_parity": "970/1000",
+      "exact_norm_text_parity_pct": 97.0,
+      "sample_norm_diffs": [
+        {
+          "id": "ami_sdm_7",
+          "audio_s": 0.85,
+          "ref": "actually th yeah",
+          "base": "i should yeah",
+          "spec": "actually yeah"
+        },
+        {
+          "id": "ami_sdm_86",
+          "audio_s": 3.44,
+          "ref": "you know it is not it is not the end of the world",
+          "base": "yeah it is not it is not the end of the world especially if you are always",
+          "spec": "yeah it is not it is not the end of the world especially if you are out"
+        },
+        {
+          "id": "ami_sdm_121",
+          "audio_s": 0.77,
+          "ref": "yeah that is handy",
+          "base": "yeah that sounds neat",
+          "spec": "yeah that is handy"
+        },
+        {
+          "id": "ami_sdm_141",
+          "audio_s": 0.79,
+          "ref": "yeah there is fridge there",
+          "base": "yes which one",
+          "spec": "yes we can"
+        },
+        {
+          "id": "ami_sdm_203",
+          "audio_s": 1.9,
+          "ref": "but well we we can have both but whatever",
+          "base": "like if you want to add more things in the future",
+          "spec": "but like if you want to add more things in the future"
+        }
+      ]
+    },
+    "earnings22": {
+      "clips": 1000,
+      "audio_min": 115.63,
+      "baseline_wall_s": 18.66,
+      "spec_wall_s": 5.476,
+      "speedup": 3.408,
+      "baseline_audio_s_per_s": 371.8,
+      "spec_audio_s_per_s": 1267.0,
+      "spec_stats": {
+        "enc_calls": 42,
+        "enc_reqs": 1000,
+        "verify_req_steps": 3471,
+        "proposed": 41502,
+        "accepted": 23488,
+        "accept_rate": 0.56595,
+        "emitted": 26959,
+        "mean_tok_per_verify_step": 7.767
+      },
+      "clips_total": 1000,
+      "clips_scored_wer": 999,
+      "ref_words": 17868,
+      "baseline_wer_pct": 7.6002,
+      "spec_wer_pct": 7.589,
+      "delta_wer_pp": -0.0112,
+      "spec_vs_base_wer_pct": 0.0943,
+      "exact_token_parity": "970/1000",
+      "exact_token_parity_pct": 97.0,
+      "exact_raw_text_parity_pct": 97.0,
+      "exact_norm_text_parity": "988/1000",
+      "exact_norm_text_parity_pct": 98.8,
+      "sample_norm_diffs": [
+        {
+          "id": "earnings22_65",
+          "audio_s": 8.28,
+          "ref": "this is one of the aspects that make us confident about our enterprise business",
+          "base": "industry this is one of the aspects that make us confident about our enterprise business",
+          "spec": "industries this is one of the aspects that make us confident about our enterprise business"
+        },
+        {
+          "id": "earnings22_154",
+          "audio_s": 6.72,
+          "ref": "yeah maybe it is just on ub max with you because i think all of those 3 founders play a people a very important role within the organization",
+          "base": "yeah maybe just a newbie because i think all of those 3 founders play a pivotal a very important role within the organization",
+          "spec": "yeah maybe just on ubimax quickly because i think all of those 3 founders play a pivotal a very important role within the organization"
+        },
+        {
+          "id": "earnings22_453",
+          "audio_s": 7.32,
+          "ref": "steadily generating high teens growth in combination with strong profitability and very strong cash flows as as stefan pointed out",
+          "base": "steadily generating high teens growth in combination with strong profitability and very strong cash flows as as stefan pointed out",
+          "spec": "steadily generating high teens growth in combination with strong profitability and very strong cash flows as stefan pointed out"
+        },
+        {
+          "id": "earnings22_499",
+          "audio_s": 6.22,
+          "ref": "so it is well balanced mix of more use cases and some price increases which you push through",
+          "base": "so it is a well balanced mix of more use cases and some price increases which we pushed through",
+          "spec": "so it is a well balanced mix of more use cases and some price increases which you push through"
+        },
+        {
+          "id": "earnings22_502",
+          "audio_s": 8.82,
+          "ref": "so we were actually quite happy to have the opportunity to regroup in some places and in some departments globally",
+          "base": "say so we were actually quite happy to have the opportunity to regroup in some places in in some departments globally so",
+          "spec": "say so we were actually quite happy to have the opportunity to regroup in some places and in some departments globally so"
+        }
+      ]
+    },
+    "gigaspeech": {
+      "clips": 1000,
+      "audio_min": 237.46,
+      "baseline_wall_s": 34.874,
+      "spec_wall_s": 8.668,
+      "speedup": 4.023,
+      "baseline_audio_s_per_s": 408.6,
+      "spec_audio_s_per_s": 1643.7,
+      "spec_stats": {
+        "enc_calls": 71,
+        "enc_reqs": 1000,
+        "verify_req_steps": 7629,
+        "proposed": 108095,
+        "accepted": 55078,
+        "accept_rate": 0.50953,
+        "emitted": 62707,
+        "mean_tok_per_verify_step": 8.22
+      },
+      "clips_total": 1000,
+      "clips_scored_wer": 1000,
+      "ref_words": 44885,
+      "baseline_wer_pct": 9.2837,
+      "spec_wer_pct": 9.2815,
+      "delta_wer_pp": -0.0022,
+      "spec_vs_base_wer_pct": 0.0245,
+      "exact_token_parity": "975/1000",
+      "exact_token_parity_pct": 97.5,
+      "exact_raw_text_parity_pct": 97.5,
+      "exact_norm_text_parity": "990/1000",
+      "exact_norm_text_parity_pct": 99.0,
+      "sample_norm_diffs": [
+        {
+          "id": "gigaspeech_POD1000000034_S0000042",
+          "audio_s": 16.06,
+          "ref": "the merger between t mobile and sprint is finally done that deal is worth about $26000000000 and leaves us with just 3 big wireless networks",
+          "base": "the merger between t mobile and sprint is finally done that deal is worth about $26000000000 and leaves us with just 3 big wireless networks",
+          "spec": "the merger between t mobile and sprint is finally done that deal is worth about $26000000000 and leaves us with just 3 big wireless networks"
+        },
+        {
+          "id": "gigaspeech_YOU1000000140_S0000149",
+          "audio_s": 14.91,
+          "ref": "do you know how listen do you know how mad you got to be to take the christmas lights off the goddamn christmas tree do you know how long it",
+          "base": "do you know how listen do you know how mad you got to be to take the christmas lights off the goddamn christmas tree do you know how long it",
+          "spec": "do you know how listen do you know how mad you got to be to take the christmas lights off the goddamn christmas tree do you know how long it"
+        },
+        {
+          "id": "gigaspeech_POD1000000043_S0000418",
+          "audio_s": 14.35,
+          "ref": "ah many of these lunatics descended on washington over the weekend where right wing paramilitary groups like the proud boys attacked police ",
+          "base": "many of these lunatics descended on washington over the weekend where right wing power military groups like the proud boys attacked police c",
+          "spec": "many of these lunatics descended on washington over the weekend where right wing paramilitary groups like the proud boys attacked police cou"
+        },
+        {
+          "id": "gigaspeech_POD1000000046_S0000307",
+          "audio_s": 14.24,
+          "ref": "she wrote all of those shot all of those produced all and star and in the same fucking year and ah in the year before i had written 5 films ",
+          "base": "wrote all of those shot all of those produced all those and started and in the same fucking year and and then the year before i had written ",
+          "spec": "wrote all of those shot all of those produced all those and started and in the same fucking year and and then the year before i had written "
+        },
+        {
+          "id": "gigaspeech_POD1000000019_S0000264",
+          "audio_s": 14.22,
+          "ref": "now maybe that guy was having a bad day or something but he does not know what the hell he is talking about he is wrong on every single poin",
+          "base": "now maybe that guy was having a bad day or something but he does not know what the hell he is talking about he is wrong on every single poin",
+          "spec": "now maybe that guy was having a bad day or something but he does not know what the hell he is talking about he is wrong on every single poin"
+        }
+      ]
+    }
+  }
+}
